@@ -17,8 +17,9 @@
 </head>
 
 <body>
+    <div class="container">
 <%@ include file="sidebar.jsp" %>
-<div class="container">
+
 
 
 
