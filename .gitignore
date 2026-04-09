@@ -1,0 +1,13 @@
+# NetBeans build and temporary files
+/build/
+/dist/
+/nbproject/private/
+
+# Compiled classes
+*.class
+
+# Logs
+*.log
+
+# JAR files in the project
+*.jar
