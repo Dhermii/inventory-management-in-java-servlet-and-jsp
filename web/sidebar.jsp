@@ -30,7 +30,11 @@
             </a>
         </li>
 
-        <li><i class="fa fa-box"></i> Product</li>
+        <li>
+             <a href="${pageContext.request.contextPath}/productDisplayServlet">
+            <i class="fa fa-box"></i> Product
+             </a>
+             </li>
         
         <li>
              <a href="${pageContext.request.contextPath}/customerDisplayServlet">
@@ -43,6 +47,8 @@
     </ul>
 
     <div class="logout">
+         <a href="${pageContext.request.contextPath}/logoutservlet">
         <i class="fa fa-sign-out"></i> Logout
+         </a>
     </div>
 </div>      

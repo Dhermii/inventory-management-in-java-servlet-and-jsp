@@ -3,14 +3,16 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/managecustomer.jsp</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/Deletecustomerservlet.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/customerDisplayServlet.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/customerservlet.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/index.html</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/manageproduct.jsp</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/userpackage/product.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/userpackage/category.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/productservlet.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/productDisplayServlet.java</file>
             <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/sidebar.jsp</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/userpackage/customer.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/manageuser.jsp</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/UserServlet.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/logoutservlet.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/categoryDisplayServlet.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/customerDisplayServlet.java</file>
         </group>
     </open-files>
 </project-private>
