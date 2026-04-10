@@ -15,7 +15,7 @@
         %>
 
         <li>
-            <a href="UserDisplayServlet">
+            <a href="${pageContext.request.contextPath}/UserDisplayServlet">
                 <i class="fa fa-users"></i> Users
             </a>
         </li>
@@ -25,13 +25,19 @@
         %>
 
         <li>
-            <a href="categoryDisplayServlet">
+            <a href="${pageContext.request.contextPath}/categoryDisplayServlet">
                 <i class="fa fa-folder"></i> Category
             </a>
         </li>
 
         <li><i class="fa fa-box"></i> Product</li>
-        <li><i class="fa fa-users"></i> Customer</li>
+        
+        <li>
+             <a href="${pageContext.request.contextPath}/customerDisplayServlet">
+            <i class="fa fa-users"></i> Customer
+            </a>
+        </li>
+        
         <li><i class="fa fa-cart-shopping"></i> Order</li>
         <li><i class="fa fa-eye"></i> View Orders</li>
     </ul>
@@ -39,5 +45,4 @@
     <div class="logout">
         <i class="fa fa-sign-out"></i> Logout
     </div>
-</div>
-        </div>
+</div>      

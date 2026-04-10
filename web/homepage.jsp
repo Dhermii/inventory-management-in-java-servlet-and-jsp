@@ -7,7 +7,7 @@
 <%@page contentType="text/html" pageEncoding="UTF-8" session="true"%>
 
 <%
-    String role = (String) session.getAttribute("role");
+    String role = (String) session.getAttribute("userRole");
 
 // If role is null, assign a default role (like "user") so the page still loads
     if (role == null) {
