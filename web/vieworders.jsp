@@ -48,9 +48,9 @@
 
 
                                     <td>
-                                        <button type="button" onclick="window.location = 'bill.jsp?orderId=<%=u.getid()%>'">
-                                            view
-                                        </button>                                       
+                                        <button onclick="window.location = 'orderdetaildisplayservlet?orderId=<%=u.getid()%>'">
+                                            View
+                                        </button>                                   
 
                                     </td>
 
