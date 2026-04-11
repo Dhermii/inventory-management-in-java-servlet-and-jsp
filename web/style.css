@@ -183,3 +183,92 @@ color:white;
 .close{
 background:#e0e0e0;
 }
+
+/*additinal for order page*/
+
+/* ORDER PAGE LAYOUT */
+
+.order-layout{
+display:grid;
+grid-template-columns: 2fr 1fr 2fr;
+gap:20px;
+}
+
+/* Panels */
+
+.panel{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+margin-bottom:20px;
+}
+
+/* Left column */
+
+.left-panels{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+/* Center column */
+
+.center-panels{
+display:flex;
+flex-direction:column;
+}
+
+/* Right column */
+
+.right-panels{
+display:flex;
+flex-direction:column;
+}
+
+/* Form panel */
+
+.form-panel label{
+margin-top:10px;
+font-size:14px;
+display:block;
+}
+
+.form-panel input,
+.form-panel select{
+width:100%;
+padding:10px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+/* Total section */
+
+.total{
+margin-top:20px;
+font-weight:bold;
+}
+
+/* Buttons */
+
+.buttons{
+margin-top:15px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+}
+
+.buttons button:last-child{
+grid-column:span 2;
+}
+
+.delete-icon{
+color:#e74c3c;
+cursor:pointer;
+font-size:18px;
+}
+
+.delete-icon:hover{
+color:#c0392b;
+}

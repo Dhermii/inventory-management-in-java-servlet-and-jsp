@@ -31,7 +31,8 @@ public class databasequery {
             // st.executeUpdate("CREATE TABLE product(product_pk INT AUTO_INCREMENT PRIMARY KEY,name varchar(250),quantity int, price int,description varchar(250),category_fk int)");
          //  st.executeUpdate("CREATE TABLE customer(customer_pk INT AUTO_INCREMENT PRIMARY KEY, name varchar(255),mobileNumber varchar(255),email varchar(255))");
            //  st.executeUpdate("CREATE TABLE orderdetail(order_pk INT AUTO_INCREMENT PRIMARY KEY, orderid varchar(255),customer_fk int, orderdate varchar(255), totalpaid int)");
-          JOptionPane.showMessageDialog(null, "table created successfully");
+         st.executeUpdate( "CREATE TABLE orderitem(item_pk INT AUTO_INCREMENT PRIMARY KEY,order_fk INT,product_fk INT,quantity INT,price INT,subtotal INT)");
+           JOptionPane.showMessageDialog(null, "table created successfully");
         } catch (Exception e) {
             JOptionPane.showMessageDialog(null, e);
         } finally {

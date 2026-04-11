@@ -31,24 +31,31 @@
         </li>
 
         <li>
-             <a href="${pageContext.request.contextPath}/productDisplayServlet">
-            <i class="fa fa-box"></i> Product
-             </a>
-             </li>
-        
-        <li>
-             <a href="${pageContext.request.contextPath}/customerDisplayServlet">
-            <i class="fa fa-users"></i> Customer
+            <a href="${pageContext.request.contextPath}/productDisplayServlet">
+                <i class="fa fa-box"></i> Product
             </a>
         </li>
-        
-        <li><i class="fa fa-cart-shopping"></i> Order</li>
+
+        <li>
+            <a href="${pageContext.request.contextPath}/customerDisplayServlet">
+                <i class="fa fa-users"></i> Customer
+            </a>
+        </li>
+
+        <li>
+            <a href="${pageContext.request.contextPath}/manageorderdisplayservlet">
+                <i class="fa fa-cart-shopping"></i> Order
+            </a>
+
+        </li>
+
+
         <li><i class="fa fa-eye"></i> View Orders</li>
     </ul>
 
     <div class="logout">
-         <a href="${pageContext.request.contextPath}/logoutservlet">
-        <i class="fa fa-sign-out"></i> Logout
-         </a>
+        <a href="${pageContext.request.contextPath}/logoutservlet">
+            <i class="fa fa-sign-out"></i> Logout
+        </a>
     </div>
 </div>      
