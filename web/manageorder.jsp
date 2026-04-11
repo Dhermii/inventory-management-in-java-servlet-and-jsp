@@ -47,7 +47,7 @@
                                         if (customerList != null) {
                                             for (customer c : customerList) {
                                     %>
-                                    <tr onclick="selectCustomer('<%=c.getid()%>','<%=c.getname()%>','<%=c.getmobile()%>','<%=c.getemail()%>')">
+                                    <tr onclick="selectCustomer('<%=c.getid()%>', '<%=c.getname()%>', '<%=c.getmobile()%>', '<%=c.getemail()%>')">
                                         <!-- code to display from database-->
                                         <td><%= c.getid()%></td>
                                         <td><%= c.getname()%></td>
@@ -172,7 +172,7 @@
 
                             <div class="buttons">
                                 <button class="save" onclick="saveOrder()">Save Order Details</button>
-                                <button class="reset">Reset</button>                               
+                                <button class="reset" onclick="resetCart()">Reset</button>                          
                             </div>
 
                         </div>
@@ -190,9 +190,10 @@
             let cart = [];
 
 
-            function selectCustomer(name, mobile, email) {
+            function selectCustomer(id, name, mobile, email) {
 
                 document.getElementById("custName").value = name;
+                document.getElementById("custName").setAttribute("data-id", id);
                 document.getElementById("custMobile").value = mobile;
                 document.getElementById("custEmail").value = email;
 
@@ -287,11 +288,14 @@
                 renderCart();
 
             }
+
             function saveOrder() {
 
-                let customer = document.getElementById("custName").value;
+                console.log("Save clicked");
 
-                if (customer == "") {
+                let customerId = document.getElementById("custName").getAttribute("data-id");
+
+                if (!customerId) {
                     alert("Select customer");
                     return;
                 }
@@ -307,23 +311,43 @@
                         "Content-Type": "application/json"
                     },
                     body: JSON.stringify({
-                        customer: customer,
+                        customerId: customerId,
                         items: cart,
                         total: total
                     })
                 })
                         .then(res => res.text())
-                        .then(data => {
+                        .then(orderId => {
 
-                            alert("Order Saved");
+                            console.log("Response from servlet:", orderId);
 
-                            cart = [];
-                            renderCart();
+                            if (!orderId || orderId === "0" || orderId === "error") {
+                                alert("Order failed");
+                                return;
+                            }
 
-                            window.location.href = "bill.jsp";
+                            alert("Order Saved: " + orderId);
 
+                            window.location.href = "bill.jsp?orderId=" + orderId;
+                        })
+                        .catch(err => {
+                            console.log("Fetch error:", err);
+                            alert("Server error");
                         });
+            }
 
+
+            function resetCart() {
+                cart = [];
+                total = 0;
+                renderCart();
+
+                document.getElementById("custName").value = "";
+                document.getElementById("custMobile").value = "";
+                document.getElementById("custEmail").value = "";
+                document.getElementById("productName").value = "";
+                document.getElementById("productPrice").value = "";
+                document.getElementById("orderQty").value = "";
             }
 
         </script>

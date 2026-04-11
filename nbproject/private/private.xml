@@ -3,16 +3,11 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/index.html</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/sidebar.jsp</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/style.css</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/manageorder.jsp</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/manageuser.jsp</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/saveorderservlet.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/categoryservlet.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/manageorderdisplayservlet.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/UserDisplayServlet.java</file>
             <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/bill.jsp</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/manageorder.jsp</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/saveorderservlet.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/manageorderdisplayservlet.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/database/databasequery.java</file>
         </group>
     </open-files>
 </project-private>
