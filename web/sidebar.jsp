@@ -50,7 +50,11 @@
         </li>
 
 
-        <li><i class="fa fa-eye"></i> View Orders</li>
+        <li>
+            <a href="${pageContext.request.contextPath}/vieworderdisplayservlet">           
+            <i class="fa fa-eye"></i> View Orders
+            </a>
+        </li>
     </ul>
 
     <div class="logout">

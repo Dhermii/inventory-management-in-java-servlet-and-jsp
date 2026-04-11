@@ -18,6 +18,7 @@ import javax.servlet.http.HttpServletResponse;
 import userpackage.product;
 import userpackage.category;
 
+
 /**
  *
  * @author herme
@@ -28,7 +29,7 @@ public class productDisplayServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest request, HttpServletResponse response)
             throws ServletException, IOException {
-        ArrayList<product> productList = new ArrayList<>();
+         ArrayList<product> productList = new ArrayList<>();
         ArrayList<category> categoryList = new ArrayList<>();
 
         try {

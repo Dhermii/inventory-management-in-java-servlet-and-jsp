@@ -3,11 +3,11 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/bill.jsp</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/manageorder.jsp</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/saveorderservlet.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/manageorderdisplayservlet.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/database/databasequery.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/vieworders.jsp</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/userpackage/order.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/vieworderdisplayservlet.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/productservlet.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/sidebar.jsp</file>
         </group>
     </open-files>
 </project-private>
