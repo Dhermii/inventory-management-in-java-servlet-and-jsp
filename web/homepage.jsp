@@ -26,9 +26,60 @@
         <div class="container">
             <%@ include file="sidebar.jsp" %>
             <div class="main">
-                <h1>Welcome to Inventory System</h1>
-                <div class="content">
-                </div><!-- comment -->
+                <div class="simple-home">
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Welcome to Inventory System</h1>
+        <p>Hello, <b><%= role %></b> 👋</p>
+        <p>Simple & Fast Inventory Management Dashboard</p>
+    </div>
+
+    <!-- QUICK CARDS -->
+    <div class="quick-grid">
+        
+         <div class="quick-card">
+            <i class="fa fa-folder"></i>
+            <h3>Category</h3>
+            <p>Manage product categories</p>
+        </div>
+
+        <div class="quick-card">
+            <i class="fa fa-box"></i>
+            <h3>Products</h3>
+            <p>Manage all items</p>
+        </div>
+
+        <div class="quick-card">
+            <i class="fa fa-users"></i>
+            <h3>Customers</h3>
+            <p>View customer list</p>
+        </div>
+
+        <div class="quick-card">
+            <i class="fa fa-cart-shopping"></i>
+            <h3>Orders</h3>
+            <p>Track sales orders</p>
+        </div>
+
+        <div class="quick-card">
+            <i class="fa fa-eye"></i>
+            <h3>View Order</h3>
+            <p>overview all orders</p>
+        </div>
+
+    </div>
+
+    <!-- INFO SECTION -->
+    <div class="info-box">
+        <h2>System Overview</h2>
+        <p>
+            This system helps you manage products, customers, and orders in a simple and efficient way.
+            Use the sidebar to navigate between modules.
+        </p>
+    </div>
+
+</div>
             </div>
         </div>
     </body>

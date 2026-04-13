@@ -8,17 +8,21 @@ Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit thi
         <title>Login Page</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="login.css">
     </head>
     <body>
+        <div class="container">
         <h2>Welcome</h2>
-        <form action="loginservlet" method="post">
+        <form action="loginservlet" method="post" class="login-box">
             Email:<br>
             <input type="text" name="email" placeholder="Enter Email"><br>
             Password:<br>
             <input type="password" name="password" placeholder="Enter Password"><br>
 
             <button type="submit">Login</button>
+            
 
         </form>
+        </div>
     </body>
 </html>

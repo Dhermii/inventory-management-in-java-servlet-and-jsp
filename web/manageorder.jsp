@@ -96,9 +96,8 @@
                                 </tbody>
                             </table>
                         </div>
-
-
-                        <!-- Customer Details -->
+                                
+                                  <!-- Customer Details -->
                         <div class="panel form-panel">
 
                             <h3>Selected Customer Details</h3>
@@ -113,35 +112,11 @@
                             <input type="text" id="custEmail" placeholder="Select from table">
 
                         </div>
-
-                    </div>
-
-
-                    <!-- CENTER -->
-                    <div class="center-panels">
-
-                        <div class="panel form-panel">
-
-                            <h3>Selected Product Details</h3>
-
-                            <label>Product name</label>
-                            <input type="text" id="productName" placeholder="product name">
-
-                            <label>Product Price</label>
-                            <input type="text" id="productPrice" placeholder="price">
-
-                            <label>Order Quantity</label>
-                            <input type="number" id="orderQty" placeholder="Enter quantity">
-
-                            <button class="save" onclick="addToCart()">Add to Cart</button>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- RIGHT SIDE -->
-                    <div class="right-panels">
+                                </div>
+                                
+                                
+                                
+                                  <div class="right-panels">
 
                         <div class="panel">
 
@@ -177,7 +152,32 @@
 
                         </div>
 
+                    
+                                 
+                   
+
+                    
+
+
+                    <!-- CENTER -->                   
+                        <div class="panel form-panel">
+
+                            <h3>Selected Product Details</h3>
+
+                            <label>Product name</label>
+                            <input type="text" id="productName" placeholder="product name">
+
+                            <label>Product Price</label>
+                            <input type="text" id="productPrice" placeholder="price">
+
+                            <label>Order Quantity</label>
+                            <input type="number" id="orderQty" placeholder="Enter quantity">
+
+                            <button class="save" onclick="addToCart()">Add to Cart</button>
+
+                        </div>                   
                     </div>
+                  
 
                 </div>
 

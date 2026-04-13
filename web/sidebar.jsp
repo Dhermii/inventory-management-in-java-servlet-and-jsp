@@ -7,12 +7,22 @@
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <div class="sidebar">
     <h2>Welcome</h2>
+    
+    <div class="profile-icon">
+    <i class="fa fa-user"></i>
+</div>
 
     <ul>
         <%
             String roleFromSession = (String) session.getAttribute("userRole");
             if (roleFromSession != null && roleFromSession.equals("superadmin")) {
         %>
+        
+         <li>
+            <a href="${pageContext.request.contextPath}/dashboardservlet">
+                <i class="fa fa-dashboard"></i> Dashboard
+            </a>
+        </li>
 
         <li>
             <a href="${pageContext.request.contextPath}/UserDisplayServlet">
@@ -55,11 +65,15 @@
             <i class="fa fa-eye"></i> View Orders
             </a>
         </li>
+        
     </ul>
 
     <div class="logout">
+        <ul>
+            <li>
         <a href="${pageContext.request.contextPath}/logoutservlet">
             <i class="fa fa-sign-out"></i> Logout
-        </a>
+        </a></li>
+        </ul>
     </div>
 </div>      
