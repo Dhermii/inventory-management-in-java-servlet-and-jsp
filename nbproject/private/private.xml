@@ -9,10 +9,9 @@
             <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/login.css</file>
             <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/loginservlet.java</file>
             <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/UserServlet.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/web/manageuser.jsp</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/DeleteUserServlet.java</file>
-            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/UserDisplayServlet.java</file>
             <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/database/databasequery.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/userpackage/password.java</file>
+            <file>file:/C:/Users/herme/Documents/NetBeansProjects/java%20inventory%20servlet%20trial/src/java/database/databaseconnection.java</file>
         </group>
     </open-files>
 </project-private>

@@ -13,6 +13,7 @@ import javax.servlet.http.HttpServletResponse;
 import java.sql.*;
 import database.databaseconnection;
 import javax.servlet.http.HttpSession;
+import userpackage.password;
 
 /**
  *
@@ -26,7 +27,7 @@ public class loginservlet extends HttpServlet {
             throws ServletException, IOException {
         // 1️⃣ Get email and password and trim spaces
         String email = request.getParameter("email").trim();
-        String password = request.getParameter("password").trim();
+        String userpassword = request.getParameter("password").trim();
 
         try {
             // 2️⃣ Connect to database
@@ -34,7 +35,9 @@ public class loginservlet extends HttpServlet {
             PreparedStatement ps = con.prepareStatement(
                     "SELECT userRole FROM appuser WHERE email=? AND password=?");
             ps.setString(1, email);
-            ps.setString(2, password);
+           
+            String hashedPassword = password.hashPassword(userpassword);
+ps.setString(2, hashedPassword);
 
             ResultSet rs = ps.executeQuery();
 

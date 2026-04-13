@@ -12,6 +12,7 @@ import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 import database.databaseconnection;
 import java.sql.*;
+import userpackage.password;
 
 /**
  *
@@ -27,7 +28,8 @@ public class UserServlet extends HttpServlet {
         String name = request.getParameter("name");
         String mobile = request.getParameter("mobile");
         String email = request.getParameter("email");
-        String password = request.getParameter("password");
+
+        String userPassword = request.getParameter("password");
         String address = request.getParameter("address");
         String status = request.getParameter("status");
 
@@ -39,7 +41,11 @@ public class UserServlet extends HttpServlet {
                 ps.setString(1, name);
                 ps.setString(2, mobile);
                 ps.setString(3, email);
-                ps.setString(4, password);
+
+                // String userPassword = request.getParameter("password");
+                String hashedPassword = password.hashPassword(userPassword);
+
+                ps.setString(4, hashedPassword);
                 ps.setString(5, address);
                 ps.setString(6, status);
                 ps.executeUpdate();
@@ -51,7 +57,7 @@ public class UserServlet extends HttpServlet {
                 ps.setString(1, name);
                 ps.setString(2, mobile);
                 ps.setString(3, email);
-                
+
                 ps.setString(4, address);
                 ps.setString(5, status);
                 ps.setInt(6, Integer.parseInt(id));
